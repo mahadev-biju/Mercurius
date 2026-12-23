@@ -1,12 +1,11 @@
 name: Build Mercurius
-    on:                                                                          
+on:                                                                          
       push:
         branches: [ "main" ]                                                     
       pull_request:                                                              
         branches: [ "main" ]                                                     
       workflow_dispatch: # Lets you trigger a build manually from the Actions tab
-  
-    jobs:
+jobs:
       build:
         name: Build (${{ matrix.target_name }})                                  
         runs-on: ${{ matrix.os }}
